@@ -21,7 +21,7 @@
 <script src="/ortak/tema.js"></script>
 <style>
 /* Renk, yazi, cerceve /ortak/tasarim.css icinden gelir; burada yalniz kimlik rengi ve yerlesim var. */
-:root { --kimlik: var(--fistik); }   /* ornek: site rengi kullanici karari */
+:root { --kimlik: var(--mor); }   /* ornek: site rengi kullanici karari */
 .app { display: grid; grid-template-columns: 340px 1fr; gap: 16px; padding: 16px; max-width: 1400px; margin: 0 auto; }
 .yan { display: grid; gap: 14px; align-content: start; min-width: 0; }
 h1 { font-size: 28px; }
@@ -117,6 +117,7 @@ body.lock { overflow: hidden; }
 #kaydir { position: absolute; left: max(10px, env(safe-area-inset-left, 0px)); bottom: 10px; z-index: 2; }
 .sahne.full #kaydir, .sahne:fullscreen #kaydir { bottom: max(10px, env(safe-area-inset-bottom, 0px)); }
 .cene { grid-template-columns: repeat(2, 1fr); margin-top: 0; }
+.cene button:nth-child(odd) { border-left: 0; } .cene button:nth-child(n+3) { border-top: 2px solid var(--cizgi); }   /* 2x2: soldaki sutunda cift kenar olmasin, satirlar arasinda cizgi */
 .adimlar { counter-reset: a 0; }   /* adimlar 1'den sayilir */
 .yukleniyor { font: 500 var(--k2) var(--f-mono); color: var(--soluk); }
 </style>
@@ -314,14 +315,14 @@ $("geri").onclick = () => goster(adim - 1); $("ileri").onclick = () => goster(ad
 addEventListener("keydown", e => { if (document.querySelector(".tour")) return; if (e.key === "ArrowRight") goster(adim + 1); else if (e.key === "ArrowLeft") goster(adim - 1); });
 
 const TUR = [
-  ["#cene", "Kaşık", "Hangi kaşığın yapımının gösterileceği seçilir."],
+  ["#cene", "Kaşık", "Yapımı gösterilecek kaşığı seçer."],
   ["#yonler", "Bakış yönü", "Dokununca kamera o yöne döner. Sağ ve sol, hastanın sağı ve soludur. Ark simgesi oklüzal bakıştır."],
-  ["canvas#view", "Döndürme ve yakınlaştırma", "Sürükleyince model döner. Telefonda iki parmakla yakınlaştırılır ve kaydırılır; bilgisayarda tekerlek ve sağ tık kullanılır."],
-  [".pager", "Adımlar arasında geçiş", "Oklarla bir önceki ya da sonraki adıma geçilir. Klavyede sol ve sağ ok tuşları da çalışır."],
+  ["canvas#view", "Döndürme ve yakınlaştırma", "Sürükleyince model döner. Telefonda iki parmak yakınlaştırır ve kaydırır; bilgisayarda tekerlek yakınlaştırır, sağ tık kaydırır."],
+  [".pager", "Adımlar arasında geçiş", "Oklar bir önceki ya da sonraki adımı açar. Klavyede sol ve sağ ok tuşları da çalışır."],
   ["#kaydir", "Kaydırma", "Açıkken sürükleme modeli döndürmez, kaydırır. Yeniden dokununca döndürmeye döner."],
   ["#tam", "Tam ekran", "Modeli tam ekranda açar."],
   [".scale", "Ölçek", "Çubuğun boyu yazan ölçü kadardır; yakınlaştırdıkça değişir."],
-  ["#aciklama", "Adım açıklaması", "Adımda ne yapıldığı, nasıl yapıldığı ve neyin kontrol edileceği yazar."],
+  ["#aciklama", "Adım açıklaması", "Adımda ne yapıldığını, nasıl yapıldığını ve neyin kontrol edileceğini gösterir."],
   ["#adimlar", "Adım listesi", "Bir adıma dokununca model o adıma geçer."],
   [".renkler", "Renkler", "Sarı alçı model, koyu kırmızı blokaj mumu, kırmızı ara mum, mavi kaşıktır. Kırmızı çizgi sulkus, lacivert çizgi kaşık sınırıdır."],
 ];
