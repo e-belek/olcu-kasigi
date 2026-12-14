@@ -1,17 +1,17 @@
 [
 {
 "ne": "Dişsiz alt çenenin tanı modeli. Kaşık bu modelin üstünde yapılır. Bu kaşığa kişisel kaşık, bireysel kaşık ya da şahsi kaşık da denir.",
-"nasil": "Model ilk ölçüden elde edilir. Kret tepesi, dış ve dil tarafındaki sulkus, frenulumlar ve retromolar pedler modelde bulunur.",
-"kontrol": "Modelde kabarcık ve kırık yoktur. Sulkus dışta ve dil tarafında bütün çevrede görünür."
+"nasil": "Model ilk ölçüden elde edilir. Kret tepesi, bukkal, labial ve lingual sulkus, frenulumlar ve retromolar pedler modelde bulunur.",
+"kontrol": "Modelde kabarcık ve kırık yoktur. Sulkus bukkal, labial ve lingual tarafta kesintisiz görünür."
 },
 {
 "ne": "Kaşığın biteceği çizgi modele çizilir.",
-"nasil": "Dışta ve dil tarafında sulkusun en derin noktaları birleştirilir. Bu çizgilere paralel, 1-1,5 mm kret yönünde ikinci çizgiler çizilir. Kaşık sınırı ikinci çizgilerdir. Arkada kaşık retromolar pedleri örter.",
+"nasil": "Bukkal, labial ve lingual tarafta sulkusun en derin noktaları birleştirilir. Bu çizgilerin 1-1,5 mm kret tarafına, onlara paralel ikinci çizgiler çizilir. Kaşık sınırı ikinci çizgilerdir. Arkada kaşık retromolar pedleri örter.",
 "kontrol": "Çizgiler kesintisizdir. Kaşık sınırı her yerde sulkus çizgisinden kısadır. Frenulumlara yer bırakılmıştır."
 },
 {
 "ne": "Sınırın içindeki andırkatlar mumla doldurulur.",
-"nasil": "Alt çenede andırkat çoğunlukla dil tarafında, arka bölgede bulunur. Mum yalnız andırkatı doldurur, fazlası kazınır.",
+"nasil": "Alt çenede andırkat çoğunlukla lingual tarafta, arka bölgede bulunur. Mum yalnız andırkatı doldurur, fazlası kazınır.",
 "kontrol": "Kaşık modelden takılmadan çıkabilir."
 },
 {
@@ -36,12 +36,12 @@
 },
 {
 "ne": "İstenirse kaşığa delikler açılır.",
-"nasil": "Delikler ront frezle, kret tepesi boyunca yaklaşık 1 cm aralıkla açılır. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur.",
+"nasil": "Delikler rond frezle, kret tepesi boyunca yaklaşık 1 cm aralıkla açılır. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur.",
 "kontrol": "Delikler sınıra, durduruculara ve sapa çok yakın değildir."
 },
 {
 "ne": "Kaşık sertleştirilir, modelden çıkarılır ve tesviye edilir. Burada kaşık modelden ayrı, iç yüzüyle görünür.",
 "nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır.",
-"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde oynamaz."
+"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde hareket etmez."
 }
 ]

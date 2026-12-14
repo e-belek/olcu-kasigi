@@ -6,7 +6,7 @@
 },
 {
 "ne": "Kaşığın biteceği çizgi modele çizilir.",
-"nasil": "Sulkusun en derin noktaları birleştirilir. Bu çizgiye paralel, 1-1,5 mm kret yönünde ikinci bir çizgi çizilir. Kaşık sınırı ikinci çizgidir. Arkada sınır yumuşak damağa biraz geçer.",
+"nasil": "Sulkusun en derin noktaları birleştirilir. Bu çizginin 1-1,5 mm kret tarafına, ona paralel ikinci bir çizgi çizilir. Kaşık sınırı ikinci çizgidir. Arkada sınır yumuşak damağa biraz geçer.",
 "kontrol": "Çizgi kesintisizdir. Kaşık sınırı her yerde sulkus çizgisinden kısadır."
 },
 {
@@ -36,12 +36,12 @@
 },
 {
 "ne": "İstenirse kaşığa delikler açılır.",
-"nasil": "Delikler ront frezle, yaklaşık 1 cm aralıkla açılır. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur.",
+"nasil": "Delikler rond frezle, yaklaşık 1 cm aralıkla açılır. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur.",
 "kontrol": "Delikler sınıra, durduruculara ve sapa çok yakın değildir."
 },
 {
 "ne": "Kaşık sertleştirilir, modelden çıkarılır ve tesviye edilir. Burada kaşık modelden ayrı, iç yüzüyle görünür.",
 "nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır.",
-"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde oynamaz."
+"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde hareket etmez."
 }
 ]

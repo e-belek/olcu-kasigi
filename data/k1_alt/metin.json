@@ -1,12 +1,12 @@
 [
 {
-"ne": "Ön dişleri duran, arka dişleri eksik alt çenenin tanı modeli. Kaşık bu modelin üstünde yapılır. Bu kaşığa kişisel kaşık, bireysel kaşık ya da şahsi kaşık da denir.",
+"ne": "Ön dişleri bulunan, arka dişleri eksik (Kennedy sınıf I) alt çenenin tanı modeli. Kaşık bu modelin üstünde yapılır. Bu kaşığa kişisel kaşık, bireysel kaşık ya da şahsi kaşık da denir.",
 "nasil": "Model ilk ölçüden elde edilir. Kaninden kanine dişler, arkada dişsiz kretler, sulkus, frenulumlar ve retromolar pedler modelde bulunur.",
-"kontrol": "Modelde kabarcık ve kırık yoktur. Dişler ve sulkus tam çıkmıştır."
+"kontrol": "Modelde kabarcık ve kırık yoktur. Dişler ve sulkus eksiksiz görünür."
 },
 {
 "ne": "Kaşığın biteceği çizgi modele çizilir.",
-"nasil": "Dışta ve dil tarafında sulkusun en derin noktaları birleştirilir. Bu çizgilere paralel, 1-1,5 mm kret yönünde ikinci çizgiler çizilir. Kaşık sınırı ikinci çizgilerdir. Arkada kaşık retromolar pedleri örter.",
+"nasil": "Bukkal, labial ve lingual tarafta sulkusun en derin noktaları birleştirilir. Bu çizgilerin 1-1,5 mm kret tarafına, onlara paralel ikinci çizgiler çizilir. Kaşık sınırı ikinci çizgilerdir. Arkada kaşık retromolar pedleri örter.",
 "kontrol": "Çizgiler kesintisizdir. Kaşık sınırı her yerde sulkus çizgisinden kısadır. Frenulumlara yer bırakılmıştır."
 },
 {
@@ -21,7 +21,7 @@
 },
 {
 "ne": "Ölçü aljinatla alınacaksa dişlerin üstüne ikinci bir kat mum konur.",
-"nasil": "İkinci kat yalnız dişlerin üstüne konur. Lastik esaslı ölçü maddesinde bu kat gerekmez.",
+"nasil": "İkinci kat yalnız dişlerin üstüne konur. Elastomer ölçü maddesinde bu kat gerekmez.",
 "kontrol": "İkinci kat dişleri tümüyle örter. Dişsiz kretlerde tek kat mum vardır."
 },
 {
@@ -41,12 +41,12 @@
 },
 {
 "ne": "İstenirse kaşığa delikler açılır.",
-"nasil": "Delikler ront frezle, dişsiz kretlerin tepesi boyunca yaklaşık 1 cm aralıkla açılır. Dişlerin üstüne delik açılmaz. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur. Lastik esaslı ölçü maddesinde delik yerine yapıştırıcı kullanılabilir.",
+"nasil": "Delikler rond frezle, dişsiz kretlerin tepesi boyunca yaklaşık 1 cm aralıkla açılır. Dişlerin üstüne delik açılmaz. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur. Elastomer ölçü maddesinde delik yerine yapıştırıcı kullanılabilir.",
 "kontrol": "Delikler yalnız dişsiz bölgededir. Sınıra, durduruculara ve sapa çok yakın değildir."
 },
 {
 "ne": "Kaşık sertleştirilir, modelden çıkarılır ve tesviye edilir. Burada kaşık modelden ayrı, iç yüzüyle görünür.",
-"nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır. Frenulumların yerine çentik açılır.",
-"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde oynamaz."
+"nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır. Frenulum bölgelerinde kaşık kenarına çentik açılır.",
+"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde hareket etmez."
 }
 ]
