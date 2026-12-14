@@ -142,6 +142,7 @@ body.lock { overflow: hidden; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/TrackballControls.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/meshopt_decoder.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const RENK = { model: 0xe6cf7a, blok: 0xa8323e, mum: 0xd85c6a, kasik: 0x4f8fc0 };
@@ -360,7 +361,7 @@ function tur() {
 $("yardim").onclick = tur;
 
 const j = u => fetch(u, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-const glb = u => new Promise((ok, hata) => new THREE.GLTFLoader().load(u, g => ok(g.scene), undefined, () => hata(new Error(u))));
+const glb = u => new Promise((ok, hata) => new THREE.GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(u, g => ok(g.scene), undefined, () => hata(new Error(u))));
 Promise.all([j(VERI + "asama.json"), CN === "ust" ? j(VERI + "sinir_ust.json") : {}, CN === "alt" ? j(VERI + "sinir_alt.json") : {}, j(VERI + "metin.json").catch(() => [])]).then(async ([A, su, sa, mt]) => {
   ADIM = A.adimlar; METIN = mt;
   A.parcalar = A.parcalar.filter(p => p.ilk >= 0);   // ponytail: adimda gorunmeyen parca (delikli bitmis kasik) yuklenmez
