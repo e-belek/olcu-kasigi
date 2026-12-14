@@ -379,7 +379,7 @@ Promise.all([j(VERI + "asama.json"), CN === "ust" ? j(VERI + "sinir_ust.json") :
     G[c].add(o); P.push({ tur: "sinir", ilk: 1, son: 1, o, cene: c });
   }
   $("adimlar").innerHTML = ""; ADIM.forEach((ad, k) => { const li = document.createElement("li"), bt = document.createElement("button"); bt.type = "button"; bt.textContent = ad; bt.onclick = () => goster(k); li.append(bt); $("adimlar").append(li); });
-  adim = Math.max(0, (+location.hash.slice(1) || 1) - 1); ceneSec(CN);
+  adim = Math.max(0, (+location.hash.slice(1) || 1) - 1); ceneSec(CN); bak(0);   // yukleme bitince On bakisi: kamera yeni boyuta gore yeniden yerlesir
   try { if (!localStorage.getItem("kasik-tur-v1")) setTimeout(tur, 800); } catch (e) {}
 }).catch(e => { $("adimlar").innerHTML = `<li class="yukleniyor">Veri yüklenemedi (${e.message}).</li>`; });
 </script>
