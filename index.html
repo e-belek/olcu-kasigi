@@ -122,11 +122,10 @@ body.lock { overflow: hidden; }
 .yukleniyor { font: 500 var(--k2) var(--f-mono); color: var(--soluk); }
 </style>
 <header class="serit"><a class="ev" href="/" aria-label="Ana sayfa">eb</a><a class="site" href="./">olcu-kasigi</a>
-  <nav></nav><button class="tema-dugme" onclick="tema()">tema</button></header>
+  <nav></nav><button type="button" class="yardim-dugme" id="yardim" title="Nasıl kullanılır?" aria-label="Nasıl kullanılır?">?</button><button class="tema-dugme" onclick="tema()">tema</button></header>
 <div class="app">
   <div class="yan">
     <div class="panel" id="seriler"><p class="grup">Kaşık</p><div class="yontem cene" id="cene"></div></div>
-    <button type="button" class="dugme kucuk ikincil" id="yardim" style="justify-self:start">Nasıl kullanılır?</button>
     <div class="panel aciklama" id="aciklama" hidden></div>
     <ol class="adimlar" id="adimlar"><li class="yukleniyor">Modeller yükleniyor.</li></ol>
     <p class="renkler"><span><i style="background:#e6cf7a"></i>alçı model</span><span><i style="background:#a8323e"></i>blokaj mumu</span><span><i style="background:#d85c6a"></i>ara mum</span><span><i style="background:#4f8fc0"></i>kaşık</span><span><i style="background:#b3261e"></i>sulkus çizgisi</span><span><i style="background:#1f4f7a"></i>kaşık sınırı</span></p>
