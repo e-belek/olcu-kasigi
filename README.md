@@ -1,6 +1,6 @@
 # Ölçü Kaşığı
 
-Total ve bölümlü protezde kişisel ölçü kaşığı yapımı, adım adım 3B. Diş Protez Teknolojisi programı için hazırlanmıştır.
+Total ve bölümlü protezde kişisel kaşık yapımı. Diş Protez Teknolojisi programı için hazırlanmıştır.
 
 Site: https://e-belek.github.io/olcu-kasigi/
 
