@@ -1,0 +1,83 @@
+{
+ "adimlar": [
+  "Model",
+  "Kaşık sınırı",
+  "Andırkat blokajı",
+  "Ara mum (bir kat)",
+  "Dişlerin üstüne ikinci kat (aljinat için)",
+  "Durdurucular",
+  "Kaşık plağı",
+  "Sap",
+  "Delikler (istenirse)",
+  "Bitmiş kaşık"
+ ],
+ "parcalar": [
+  {
+   "dosya": "model_k1_ust.glb",
+   "tur": "model",
+   "ilk": 0,
+   "son": 9
+  },
+  {
+   "dosya": "blok_k1_ust.glb",
+   "tur": "blok",
+   "ilk": 2,
+   "son": 8
+  },
+  {
+   "dosya": "mum1_k1_ust.glb",
+   "tur": "mum",
+   "ilk": 3,
+   "son": 3
+  },
+  {
+   "dosya": "mum2_k1_ust.glb",
+   "tur": "mum",
+   "ilk": 4,
+   "son": 4
+  },
+  {
+   "dosya": "mum_durdurucu_k1_ust.glb",
+   "tur": "mum",
+   "ilk": 5,
+   "son": 8
+  },
+  {
+   "dosya": "plak_k1_ust.glb",
+   "tur": "kasik",
+   "ilk": 6,
+   "son": 7
+  },
+  {
+   "dosya": "sap_k1_ust.glb",
+   "tur": "kasik",
+   "ilk": 7,
+   "son": 8
+  },
+  {
+   "dosya": "plak_delikli_k1_ust.glb",
+   "tur": "kasik",
+   "ilk": 8,
+   "son": 8
+  },
+  {
+   "dosya": "kasik_k1_ust.glb",
+   "tur": "kasik",
+   "ilk": -1,
+   "son": -1
+  },
+  {
+   "dosya": "kasik_delikli_k1_ust.glb",
+   "tur": "kasik",
+   "ilk": 9,
+   "son": 9
+  }
+ ],
+ "renk": {
+  "model": "#e6cf7a",
+  "blok": "#a8323e",
+  "mum": "#d85c6a",
+  "kasik": "#4f8fc0"
+ },
+ "not": "kasik_k1_ust.glb: bitmis kasigin deliksiz hali; adimlarda yok; son adim delikli kasik"
+}

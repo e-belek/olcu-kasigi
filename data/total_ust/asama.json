@@ -1,0 +1,76 @@
+{
+ "adimlar": [
+  "Model",
+  "Kaşık sınırı",
+  "Andırkat blokajı",
+  "Ara mum",
+  "Doku durdurucu pencereleri",
+  "Kaşık plağı",
+  "Sap",
+  "Delikler (istenirse)",
+  "Bitmiş kaşık"
+ ],
+ "parcalar": [
+  {
+   "dosya": "model_ust.glb",
+   "tur": "model",
+   "ilk": 0,
+   "son": 8
+  },
+  {
+   "dosya": "blok_ust.glb",
+   "tur": "blok",
+   "ilk": 2,
+   "son": 7
+  },
+  {
+   "dosya": "mum_ust.glb",
+   "tur": "mum",
+   "ilk": 3,
+   "son": 3
+  },
+  {
+   "dosya": "mum_pencere_ust.glb",
+   "tur": "mum",
+   "ilk": 4,
+   "son": 7
+  },
+  {
+   "dosya": "plak_ust.glb",
+   "tur": "kasik",
+   "ilk": 5,
+   "son": 6
+  },
+  {
+   "dosya": "sap_ust.glb",
+   "tur": "kasik",
+   "ilk": 6,
+   "son": 7
+  },
+  {
+   "dosya": "plak_delikli_ust.glb",
+   "tur": "kasik",
+   "ilk": 7,
+   "son": 7
+  },
+  {
+   "dosya": "kasik_ust.glb",
+   "tur": "kasik",
+   "ilk": -1,
+   "son": -1
+  },
+  {
+   "dosya": "kasik_delikli_ust.glb",
+   "tur": "kasik",
+   "ilk": 8,
+   "son": 8
+  }
+ ],
+ "renk": {
+  "model": "#e6cf7a",
+  "blok": "#a8323e",
+  "mum": "#d85c6a",
+  "kasik": "#4f8fc0"
+ },
+ "not": "kasik_ust.glb: bitmis kasigin deliksiz hali; adimlarda yok (ilk = son = -1); son adim delikli kasik"
+}

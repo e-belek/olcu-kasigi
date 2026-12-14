@@ -1,0 +1,52 @@
+[
+{
+"ne": "Ön dişleri duran, arka dişleri eksik üst çenenin tanı modeli. Kaşık bu modelin üstünde yapılır. Bu kaşığa kişisel kaşık, bireysel kaşık ya da şahsi kaşık da denir.",
+"nasil": "Model ilk ölçüden elde edilir. Kaninden kanine dişler, arkada dişsiz kretler, sulkus, frenulumlar, tüberler ve damak modelde bulunur.",
+"kontrol": "Modelde kabarcık ve kırık yoktur. Dişler ve sulkus tam çıkmıştır."
+},
+{
+"ne": "Kaşığın biteceği çizgi modele çizilir.",
+"nasil": "Sulkusun en derin noktaları birleştirilir. Bu çizgiye paralel, 1-1,5 mm kret yönünde ikinci bir çizgi çizilir. Kaşık sınırı ikinci çizgidir. Arkada sınır tüberleri örter ve yumuşak damağa biraz geçer.",
+"kontrol": "Çizgi kesintisizdir. Kaşık sınırı her yerde sulkus çizgisinden kısadır. Frenulumlara yer bırakılmıştır."
+},
+{
+"ne": "Sınırın içindeki diş ve doku andırkatları mumla doldurulur.",
+"nasil": "Dişlerin boyun bölgeleri ve diş araları doldurulur. Dokudaki andırkatlar da doldurulur. Mum yalnız andırkatı doldurur, fazlası kazınır.",
+"kontrol": "Kaşık modelden takılmadan çıkabilir."
+},
+{
+"ne": "Ölçü maddesine yer açmak için modelin üstüne bir kat mum konur.",
+"nasil": "Plak mumu yumuşatılır. Dişlerin, kretlerin ve damağın üstüne, sınır çizgisine kadar sıkıca bastırılır. Mum ile model arasında hava boşluğu kalmaz.",
+"kontrol": "Mum her yerde aynı kalınlıktadır. Kenarı sınır çizgisini geçmez."
+},
+{
+"ne": "Ölçü aljinatla alınacaksa dişlerin üstüne ikinci bir kat mum konur.",
+"nasil": "İkinci kat yalnız dişlerin üstüne konur. Lastik esaslı ölçü maddesinde bu kat gerekmez.",
+"kontrol": "İkinci kat dişleri tümüyle örter. Dişsiz kretlerde tek kat mum vardır."
+},
+{
+"ne": "Mumda dört durdurucunun yeri açılır.",
+"nasil": "Önde iki yanda lateral kesicilerin kesici kenarında mum çıkarılır. Arkada iki yanda, dişsiz kretin tepesinde 1. molar hizasında birer açıklık açılır. Mum modele kadar kesilir. Açığa çıkan alçı yüzeyi lakla ya da ayırıcıyla yalıtılır.",
+"kontrol": "Dört açıklık vardır: ikisi dişlerde, ikisi dişsiz kretlerde. Hepsinde model görünür."
+},
+{
+"ne": "Kaşık plağı mumun üstüne adapte edilir.",
+"nasil": "Muma ince vazelin sürülür. Plak 1,5-2 mm kalınlıkta hazırlanır ve mumun üstüne bastırılır. Plak durdurucu yerlerinde modele değer. Kenarı kaşık sınırında biter. Plak otopolimerizan akrilikten ya da ışıkla sertleşen plaktan yapılır.",
+"kontrol": "Plakta ince kalan yer yoktur. Kenar sınır çizgisindedir."
+},
+{
+"ne": "Kaşığa sap eklenir.",
+"nasil": "Sap orta kesiciler bölgesine, orta hatta tutturulur. L biçimindedir: önce dişlerden uzaklaşır, sonra öne uzanır. Dudağı serbest bırakır.",
+"kontrol": "Sap sağlamdır. Dudağın önünde serbest durur."
+},
+{
+"ne": "İstenirse kaşığa delikler açılır.",
+"nasil": "Delikler ront frezle, dişsiz kretlerin tepesi boyunca ve damakta yaklaşık 1 cm aralıkla açılır. Dişlerin üstüne delik açılmaz. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur. Lastik esaslı ölçü maddesinde delik yerine yapıştırıcı kullanılabilir.",
+"kontrol": "Delikler yalnız dişsiz bölgededir. Sınıra, durduruculara ve sapa çok yakın değildir."
+},
+{
+"ne": "Kaşık sertleştirilir, modelden çıkarılır ve tesviye edilir. Burada kaşık modelden ayrı, iç yüzüyle görünür.",
+"nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır. Frenulumların yerine çentik açılır.",
+"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde oynamaz."
+}
+]

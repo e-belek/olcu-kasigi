@@ -1,0 +1,47 @@
+[
+{
+"ne": "Dişsiz alt çenenin tanı modeli. Kaşık bu modelin üstünde yapılır. Bu kaşığa kişisel kaşık, bireysel kaşık ya da şahsi kaşık da denir.",
+"nasil": "Model ilk ölçüden elde edilir. Kret tepesi, dış ve dil tarafındaki sulkus, frenulumlar ve retromolar pedler modelde bulunur.",
+"kontrol": "Modelde kabarcık ve kırık yoktur. Sulkus dışta ve dil tarafında bütün çevrede görünür."
+},
+{
+"ne": "Kaşığın biteceği çizgi modele çizilir.",
+"nasil": "Dışta ve dil tarafında sulkusun en derin noktaları birleştirilir. Bu çizgilere paralel, 1-1,5 mm kret yönünde ikinci çizgiler çizilir. Kaşık sınırı ikinci çizgilerdir. Arkada kaşık retromolar pedleri örter.",
+"kontrol": "Çizgiler kesintisizdir. Kaşık sınırı her yerde sulkus çizgisinden kısadır. Frenulumlara yer bırakılmıştır."
+},
+{
+"ne": "Sınırın içindeki andırkatlar mumla doldurulur.",
+"nasil": "Alt çenede andırkat çoğunlukla dil tarafında, arka bölgede bulunur. Mum yalnız andırkatı doldurur, fazlası kazınır.",
+"kontrol": "Kaşık modelden takılmadan çıkabilir."
+},
+{
+"ne": "Ölçü maddesine yer açmak için modelin üstüne mum konur.",
+"nasil": "Bir kat plak mumu yumuşatılır ve modele bastırılır. Mum ile model arasında hava boşluğu kalmaz. Mum kaşık sınırında kesilir.",
+"kontrol": "Mum her yerde aynı kalınlıktadır. Kenarı sınır çizgisini geçmez."
+},
+{
+"ne": "Ara mumda kret tepesinde dört pencere açılır.",
+"nasil": "Pencereler kanin ve molar bölgelerinde, kret tepesinde açılır. Mum alçıya kadar kesilir. Kaşık plağı bu pencerelere dolar ve durdurucuları oluşturur.",
+"kontrol": "Dört pencere vardır. Hepsinde alçı görünür."
+},
+{
+"ne": "Kaşık plağı mumun üstüne adapte edilir.",
+"nasil": "Alçıya ayırıcı, muma ince vazelin sürülür. Plak 1,5-2 mm kalınlıkta hazırlanır ve mumun üstüne bastırılır. Plak pencerelerde alçıya değer. Kenarı kaşık sınırında biter. Plak otopolimerizan akrilikten ya da ışıkla sertleşen plaktan yapılır.",
+"kontrol": "Plakta ince kalan yer yoktur. Kenar sınır çizgisindedir."
+},
+{
+"ne": "Kaşığa sap eklenir.",
+"nasil": "Sap orta hatta, ön kretin üstüne yapıştırılır. L biçimindedir: önce yukarı çıkar, sonra öne uzanır. Dudağın hareketini engellemez.",
+"kontrol": "Sap sağlamdır. Dudağın önünde serbest durur."
+},
+{
+"ne": "İstenirse kaşığa delikler açılır.",
+"nasil": "Delikler ront frezle, kret tepesi boyunca yaklaşık 1 cm aralıkla açılır. Ölçü maddesinin fazlası deliklerden çıkar ve madde kaşığa tutunur.",
+"kontrol": "Delikler sınıra, durduruculara ve sapa çok yakın değildir."
+},
+{
+"ne": "Kaşık sertleştirilir, modelden çıkarılır ve tesviye edilir. Burada kaşık modelden ayrı, iç yüzüyle görünür.",
+"nasil": "Plak polimerize edilir. Kaşık modelden ayrılır, içindeki mum temizlenir. Kenarlar frezle sınır çizgisine kadar düzeltilir ve yuvarlatılır.",
+"kontrol": "Kenarda keskin yer yoktur. İç yüzde dört durdurucu görünür. Kaşık modelde oynamaz."
+}
+]
