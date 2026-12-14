@@ -148,9 +148,9 @@ body.lock { overflow: hidden; }
 const $ = id => document.getElementById(id);
 const RENK = { model: 0xe6cf7a, blok: 0xa8323e, mum: 0xd85c6a, kasik: 0x4f8fc0 };
 const YON = [["Ön", 0, 10], ["Sağ", -90, 5], ["Sol", 90, 5], ["Arka", 180, 10], ["Oklüzal", 0, 90]];   // ad, onden donus, yukselme (derece); Sag = hastanin sagi
-// seriler: klasor (data/<ad>/), dugme adi, cene. Secim adres satirinda (?seri=); sayfa yeniden yuklenir.
+// seriler: klasor (data/<ad>/), dugme adi, cene. Secim adres satirinda (?seri=); sayfa yenilenmeden gecilir, acilan seri bellekte kalir.
 const SERILER = [["total_ust", "Üst total", "ust"], ["total_alt", "Alt total", "alt"], ["k1_ust", "Üst Kennedy I", "ust"], ["k1_alt", "Alt Kennedy I", "alt"]];
-const [SERI, SERIAD, CN] = SERILER.find(x => x[0] === new URLSearchParams(location.search).get("seri")) || SERILER[0], VERI = `data/${SERI}/`;
+let [SERI, SERIAD, CN] = SERILER.find(x => x[0] === new URLSearchParams(location.search).get("seri")) || SERILER[0];
 const canvas = $("view"), rnd = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
 rnd.setPixelRatio(Math.min(devicePixelRatio, 2));
 const sahne = new THREE.Scene(), kam = new THREE.PerspectiveCamera(30, 1, 1, 3000), isik = new THREE.DirectionalLight(0xffffff, 0.5);
@@ -206,7 +206,7 @@ function acik(a) {
   if (an !== undefined && !matchMedia("(prefers-reduced-motion: reduce)").matches) { ac = { t0: performance.now(), a }; mentese(a ? 0 : Math.PI); }
 }
 function ac_kay() { if (!ac) return; const k = Math.min(1, (performance.now() - ac.t0) / 450), e = k * k * (3 - 2 * k); mentese((ac.a ? e : 1 - e) * Math.PI); if (k === 1) ac = null; }
-let METIN = [], ADIM = [], adim = 0, cene = "iki", gor = "iki", okl = false, elle = false, R = 50; const P = [], orta = new THREE.Vector3(), kutu = new THREE.Box3();   // gor: gorunen cene; okl: okluzal bakis secili
+let METIN = [], ADIM = [], adim = 0, cene = "iki", gor = "iki", okl = false, elle = false, R = 50; let P = []; const orta = new THREE.Vector3(), kutu = new THREE.Box3();   // gor: gorunen cene; okl: okluzal bakis secili
 const ceneOf = d => /_ust|dis_[12]/.test(d) ? "ust" : "alt";
 
 function gorunur(g) { gor = g; P.forEach(p => { p.o.visible = p.ilk <= adim && adim <= p.son && (gor === "iki" || p.cene === gor) && !(p.tur === "model" && adim === ADIM.length - 1); }); cerceve(); }   // son adim: kasik modelden ayri, tek basina
@@ -291,8 +291,7 @@ new ResizeObserver(boyut).observe(canvas);
   $("olcek").style.width = mm * ppm + "px"; if ($("olcekmm").textContent !== t) $("olcekmm").textContent = t;
 })();
 YON.forEach((y, i) => { const b = document.createElement("button"); b.type = "button"; b.title = y[0]; b.setAttribute("aria-label", y[0]); if (y[0] === "Oklüzal") b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M5.5 20v-8.5a6.5 6.5 0 0 1 13 0V20"/></svg>'; else b.textContent = y[0]; b.onclick = () => bak(i); $("yonler").append(b); });
-SERILER.forEach(([s, ad]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = ad; b.setAttribute("aria-pressed", s === SERI); b.onclick = () => { if (s !== SERI) location.href = "?seri=" + s; }; $("cene").append(b); });
-$("tag").textContent = SERIAD + " kaşığı";
+SERILER.forEach(([s, ad]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = ad; b.dataset.s = s; b.onclick = () => { if (s !== SERI) seriSec(s).catch(hata); }; $("cene").append(b); });
 { // tam ekran: once tarayicinin kendi tam ekrani; yoksa ya da reddedilirse (iPhone) sayfayi kaplayan sinif
   const A = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   const K = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
@@ -363,23 +362,38 @@ $("yardim").onclick = tur;
 
 const j = u => fetch(u, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 const glb = u => new Promise((ok, hata) => new THREE.GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(u, g => ok(g.scene), undefined, () => hata(new Error(u))));
-Promise.all([j(VERI + "asama.json"), CN === "ust" ? j(VERI + "sinir_ust.json") : {}, CN === "alt" ? j(VERI + "sinir_alt.json") : {}, j(VERI + "metin.json").catch(() => [])]).then(async ([A, su, sa, mt]) => {
-  ADIM = A.adimlar; METIN = mt;
+const S = {};   // ponytail: acilan seri bellekte kalir; geri donunce yeniden indirilmez
+const seriYukle = s => S[s] ||= (cn => Promise.all([j(`data/${s}/asama.json`), cn === "ust" ? j(`data/${s}/sinir_ust.json`) : {}, cn === "alt" ? j(`data/${s}/sinir_alt.json`) : {}, j(`data/${s}/metin.json`).catch(() => [])]))(SERILER.find(x => x[0] === s)[2]).then(async ([A, su, sa, mt]) => {
+  const d = { ADIM: A.adimlar, METIN: mt, P: [] };
   A.parcalar = A.parcalar.filter(p => p.ilk >= 0);   // ponytail: adimda gorunmeyen parca (delikli bitmis kasik) yuklenmez
-  (await Promise.all(A.parcalar.map(p => glb(VERI + p.dosya)))).forEach((o, i) => {
+  (await Promise.all(A.parcalar.map(p => glb(`data/${s}/` + p.dosya)))).forEach((o, i) => {
     const p = A.parcalar[i], m = new THREE.MeshStandardMaterial({ color: RENK[p.tur], roughness: 0.65, metalness: 0, side: THREE.DoubleSide });
     o.traverse(x => { if (x.isMesh) { if (!x.geometry.attributes.normal) x.geometry.computeVertexNormals(); x.material = m; } });
-    const c = ceneOf(p.dosya); G[c].add(o); P.push({ ...p, o, cene: c });
+    const c = ceneOf(p.dosya); o.visible = false; G[c].add(o); d.P.push({ ...p, o, cene: c });
   });
   // baz plak siniri: 2. adimda modelin ustune cizgi (ince boru; WebGL cizgisi 1 pikselden kalin olmuyor)
-  for (const [c, s] of [["ust", su], ["alt", sa]]) for (const [ad, v] of Object.entries(s)) {
+  for (const [c, sn] of [["ust", su], ["alt", sa]]) for (const [ad, v] of Object.entries(sn)) {
     const o = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(v.map(q => new THREE.Vector3(...q))), v.length, 0.3, 6), new THREE.MeshBasicMaterial({ color: ad.startsWith("sulkus") ? 0xb3261e : 0x1f4f7a }));
     // ponytail: egri uclarina ayni kalinlikta kure; parcalar arasi 0,4 mm'lik ek bosluklarini kapatir
     for (const q of [v[0], v[v.length - 1]]) { const k = new THREE.Mesh(new THREE.SphereGeometry(0.3, 8, 6), o.material); k.position.set(...q); o.add(k); }
-    G[c].add(o); P.push({ tur: "sinir", ilk: 1, son: 1, o, cene: c });
+    o.visible = false; G[c].add(o); d.P.push({ tur: "sinir", ilk: 1, son: 1, o, cene: c });
   }
+  return d;
+}).catch(e => { delete S[s]; throw e; });   // yuklenemeyen seri bir dahaki secimde yeniden denenir
+const hata = e => { $("adimlar").innerHTML = `<li class="yukleniyor">Veri yüklenemedi (${e.message}).</li>`; };
+async function seriSec(s) {
+  [SERI, SERIAD, CN] = SERILER.find(x => x[0] === s);
+  [...$("cene").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.s === s));
+  $("tag").textContent = SERIAD + " kaşığı"; history.replaceState(null, "", `?seri=${s}${location.hash}`);
+  const d = await seriYukle(s); if (s !== SERI) return;   // yuklenirken baska seri secildiyse birak
+  P.forEach(p => { p.o.visible = false; });   // onceki serinin parcalari gizlenir
+  P = d.P; ADIM = d.ADIM; METIN = d.METIN;
   $("adimlar").innerHTML = ""; ADIM.forEach((ad, k) => { const li = document.createElement("li"), bt = document.createElement("button"); bt.type = "button"; bt.textContent = ad; bt.onclick = () => goster(k); li.append(bt); $("adimlar").append(li); });
-  adim = Math.max(0, (+location.hash.slice(1) || 1) - 1); ceneSec(CN); bak(0);   // yukleme bitince On bakisi: kamera yeni boyuta gore yeniden yerlesir
+  ceneSec(CN);
+}
+adim = Math.max(0, (+location.hash.slice(1) || 1) - 1);
+seriSec(SERI).then(() => {
+  bak(0);   // yukleme bitince On bakisi: kamera yeni boyuta gore yeniden yerlesir
   try { if (!localStorage.getItem("kasik-tur-v1")) setTimeout(tur, 800); } catch (e) {}
-}).catch(e => { $("adimlar").innerHTML = `<li class="yukleniyor">Veri yüklenemedi (${e.message}).</li>`; });
+}).catch(hata);
 </script>
