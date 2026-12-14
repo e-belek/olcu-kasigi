@@ -221,7 +221,7 @@ function bak(i) {
 let an; const sonUp = new THREE.Vector3(0, 1, 0);
 function yerles(h, d, r) {
   const o1 = d.clone().multiplyScalar(r / Math.sin(15 * Math.PI / 180) * 1.05 * Math.max(1, 1 / kam.aspect)), o0 = kam.position.clone().sub(ctl.target);
-  if (an !== undefined && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (an !== undefined && isFinite(o0.lengthSq()) && o0.lengthSq() > 0 && !matchMedia("(prefers-reduced-motion: reduce)").matches) {   // ponytail: kamera bozuksa (NaN, sifir) kaymadan aninda yerlesir
     an = { t0: performance.now(), h0: ctl.target.clone(), h1: h.clone(), o0, o1, ek: new THREE.Vector3().crossVectors(o0, o1).normalize(), aci: o0.angleTo(o1) };
     if (!kam.up.equals(sonUp)) { an.q0 = kam.quaternion.clone(); an.q1 = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(o1, new THREE.Vector3(), kam.up)); an.up1 = kam.up.clone(); }
     else if (kam.up.y === 1) {   // yatayda doner, yukseklik ayri gecer (modelin tepesinden asmaz). Karsi yone (Sag -> Sol) on taraftan dolasir.
@@ -276,11 +276,12 @@ function goster(n) {
 }
 function ceneSec(c) { cene = c; goster(adim); }
 
-function boyut() { const w = canvas.clientWidth, h = canvas.clientHeight; rnd.setSize(w, h, false); kam.aspect = w / h; kam.updateProjectionMatrix(); ctl.handleResize(); }
+function boyut() { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;   // gizli canvas (0 boy): oran bozulmasin
+  rnd.setSize(w, h, false); kam.aspect = w / h; kam.updateProjectionMatrix(); ctl.handleResize(); }
 new ResizeObserver(boyut).observe(canvas);
 (function ciz() {
   requestAnimationFrame(ciz); kay(); ac_kay(); ctl.update();
-  const u = kutu.clampPoint(ctl.target, new THREE.Vector3()).sub(ctl.target); if (u.lengthSq()) { ctl.target.add(u); kam.position.add(u); }   // kaydirma siniri: bakis merkezi model kutusunun disina cikamaz
+  const u = kutu.isEmpty() ? new THREE.Vector3() : kutu.clampPoint(ctl.target, new THREE.Vector3()).sub(ctl.target); if (u.lengthSq()) { ctl.target.add(u); kam.position.add(u); }   // kaydirma siniri: bakis merkezi model kutusunun disina cikamaz
   rnd.render(sahne, kam);
   // olcek cubugu: hedef uzakligindaki 1 mm kac piksel; cubuk en az 40 px olacak yuvarlak boy secilir
   const ppm = canvas.clientHeight / (2 * kam.position.distanceTo(ctl.target) * Math.tan(kam.fov * Math.PI / 360));
